@@ -8,3 +8,4 @@ So far I implemented or at least used a part of these patterns:
 4. [Component](http://gameprogrammingpatterns.com/component.html)
 5. [Flyweight](http://gameprogrammingpatterns.com/flyweight.html)
 6. [Null object](https://en.wikipedia.org/wiki/Null_object_pattern)
+7. [Subclass Sandbox](https://gameprogrammingpatterns.com/subclass-sandbox.html)
